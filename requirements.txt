@@ -1,0 +1,18 @@
+# Streamlit Dashboard Dependencies
+streamlit==1.56.0
+pandas==3.0.2
+plotly==6.7.0
+
+# Core Application Dependencies
+python-dotenv==1.0.0
+typer==0.15.1
+pydantic==2.10.6
+jinja2==3.1.6
+
+# Database
+# SQLite is built into Python, no need to install
+
+# Optional: If you want to use other features
+# Uncomment as needed
+# numpy==2.3.2
+# scipy==1.15.2

@@ -1,0 +1,6 @@
+products:
+  - key: groww
+    display_name: Groww
+    appstore_id: "1478560813"
+    playstore_id: "com.nextbillion.groww"
+    country: "in"
